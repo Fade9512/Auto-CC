@@ -1,0 +1,3 @@
+# Keep personal assignment files local while preserving this directory.
+*
+!.gitignore
